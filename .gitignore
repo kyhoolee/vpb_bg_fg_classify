@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local datasets and transcripts
+data/*.mp3
+data/*.wav
+data/*.flac
+data/*.json
+
+# Experiment outputs
+out/*.csv
+out/*.json
+
+# Misc
+.DS_Store
+.ipynb_checkpoints/
+
